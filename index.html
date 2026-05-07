@@ -1,0 +1,888 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Banana – Find your dream property with verified listings and trusted agents. Buy, sell, and rent premium real estate." />
+  <title>Banana | Buy. Sell. Rent.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@300;400;700;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; script-src 'self' 'unsafe-inline';">
+</head>
+<body>
+
+  <!-- Scroll Progress Bar -->
+  <div class="scroll-progress-bar" id="scroll-progress-bar"></div>
+
+  <!-- Back to Top Button -->
+  <button class="back-to-top" id="back-to-top" aria-label="Back to top">↑</button>
+
+  <!-- ======= NAVBAR ======= -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#" class="nav-logo" id="nav-logo">
+        <span class="logo-icon">🏠</span>
+        <span class="logo-text">BANANA</span>
+        <span class="logo-sub">REAL ESTATE</span>
+      </a>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li class="nav-dropdown">
+          <a href="#explore" class="nav-link">Explore <span class="arrow">▾</span></a>
+          <ul class="dropdown-menu">
+            <li><a href="#">Residential</a></li>
+            <li><a href="#">Commercial</a></li>
+            <li><a href="#">Luxury Villas</a></li>
+          </ul>
+        </li>
+        <li><a href="#sell" class="nav-link">Sell</a></li>
+        <li><a href="#submit" class="nav-link">Submit Property</a></li>
+        <li><a href="#reviews" class="nav-link">Reviews</a></li>
+        <li><a href="#blogs" class="nav-link">Blogs</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+
+      <a href="#contact" class="btn-buy-template" id="btn-buy-template">
+        Buy Template <span>›</span>
+      </a>
+
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ======= HERO SECTION ======= -->
+  <section class="hero" id="hero">
+    <div class="hero-bg-wrapper">
+      <img src="hero-bg.png" alt="Beautiful property with garden" class="hero-bg-img" id="hero-bg-img" />
+      <div class="hero-overlay"></div>
+      <!-- Grid lines like Framer style -->
+      <div class="grid-overlay"></div>
+    </div>
+
+    <div class="hero-content">
+      <h1 class="hero-headline" id="hero-headline">
+        <span class="word" data-delay="0">buy.</span>
+        <span class="word" data-delay="0.15">sell.</span>
+        <span class="word" data-delay="0.30">rent.</span>
+      </h1>
+
+      <p class="hero-subtitle" id="hero-subtitle">
+        Find your dream property with<br />verified listings and trusted agents
+      </p>
+
+      <a href="#explore" class="btn-view-properties" id="btn-view-properties">
+        VIEW PROPERTIES <span class="btn-arrow">›</span>
+      </a>
+    </div>
+
+    <!-- Framer badge -->
+    <div class="framer-badge" id="framer-badge">
+      <span>🖼</span> Made in Framer
+    </div>
+
+    <!-- Scroll indicator -->
+    <div class="scroll-indicator" id="scroll-indicator">
+      <div class="scroll-dot"></div>
+    </div>
+  </section>
+
+  <!-- ======= STATS SECTION ======= -->
+  <section class="stats-section" id="stats">
+    <div class="stats-container">
+      <div class="stat-item" data-count="5000">
+        <span class="stat-number" id="stat-1">0</span><span class="stat-plus">+</span>
+        <p class="stat-label">Properties Listed</p>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat-item" data-count="1200">
+        <span class="stat-number" id="stat-2">0</span><span class="stat-plus">+</span>
+        <p class="stat-label">Happy Clients</p>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat-item" data-count="350">
+        <span class="stat-number" id="stat-3">0</span><span class="stat-plus">+</span>
+        <p class="stat-label">Trusted Agents</p>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat-item" data-count="15">
+        <span class="stat-number" id="stat-4">0</span><span class="stat-plus">+</span>
+        <p class="stat-label">Years Experience</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======= FEATURES SECTION ======= -->
+  <section class="features-section" id="about">
+    <div class="features-container">
+      <div class="section-label reveal-up" data-delay="0">WHY CHOOSE US</div>
+      <h2 class="section-heading reveal-up" data-delay="100">The Smarter Way to<br /><span class="highlight">Find Property</span></h2>
+
+      <div class="features-grid">
+        <div class="feature-card" id="feat-1">
+          <div class="feature-icon">🔍</div>
+          <h3>Smart Search</h3>
+          <p>AI-powered property matching based on your preferences and budget.</p>
+        </div>
+        <div class="feature-card" id="feat-2">
+          <div class="feature-icon">✅</div>
+          <h3>Verified Listings</h3>
+          <p>Every property is thoroughly verified by our expert team before listing.</p>
+        </div>
+        <div class="feature-card" id="feat-3">
+          <div class="feature-icon">👤</div>
+          <h3>Trusted Agents</h3>
+          <p>Work with certified, experienced agents who prioritize your needs.</p>
+        </div>
+        <div class="feature-card" id="feat-4">
+          <div class="feature-icon">💰</div>
+          <h3>Best Price Guarantee</h3>
+          <p>Transparent pricing with no hidden costs — ever.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======= RECENT LISTINGS SECTION ======= -->
+  <section class="listings-section" id="explore">
+    <div class="listings-container">
+
+      <!-- Section Header -->
+      <div class="listings-header">
+        <div class="section-label-dark reveal-up" data-delay="0">RECENT LISTINGS</div>
+        <h2 class="listings-heading reveal-up" data-delay="120">
+          Take a peek at hottest homes<br />and discover what could be yours
+        </h2>
+      </div>
+
+      <!-- Property Cards Grid -->
+      <div class="listings-grid" id="listings-grid">
+
+        <!-- Card 1 -->
+        <div class="prop-card" id="prop-card-1">
+          <div class="prop-img-wrapper">
+            <img src="prop1.png" alt="Luxury beachfront villa Miami Beach" class="prop-img" loading="lazy" />
+            <span class="prop-badge badge-sale">FOR SALE</span>
+            <a href="#contact" class="prop-visit-btn" id="visit-btn-1">
+              <span class="visit-icon">▶</span> Visit
+            </a>
+            <div class="prop-img-overlay"></div>
+          </div>
+          <div class="prop-info">
+            <p class="prop-address">📍 340 Collins Ave, Miami Beach, FL 33139</p>
+            <div class="prop-meta">
+              <span class="meta-item">🛏 6</span>
+              <span class="meta-item">🚿 5</span>
+              <span class="meta-item">🌡 A/C</span>
+              <span class="meta-item">📐 6,840 sqft</span>
+            </div>
+            <p class="prop-title">Luxury 6-Bedroom Beachfront Villa<br />for sale in Miami Beach, Florida</p>
+            <div class="prop-footer">
+              <span class="prop-price">$12,500,000</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="prop-card" id="prop-card-2">
+          <div class="prop-img-wrapper">
+            <img src="prop2.png" alt="Modern home for rent Dallas Texas" class="prop-img" loading="lazy" />
+            <span class="prop-badge badge-rent">FOR RENT</span>
+            <a href="#contact" class="prop-visit-btn" id="visit-btn-2">
+              <span class="visit-icon">▶</span> Visit
+            </a>
+            <div class="prop-img-overlay"></div>
+          </div>
+          <div class="prop-info">
+            <p class="prop-address">📍 6485 Lakeridge Dr, Dallas, TX 75238</p>
+            <div class="prop-meta">
+              <span class="meta-item">🛏 4</span>
+              <span class="meta-item">🚿 10</span>
+              <span class="meta-item">🌡 A/C</span>
+              <span class="meta-item">📐 3,600 sqft</span>
+            </div>
+            <p class="prop-title">Elegant 4-Bedroom Single-Family<br />Home for Rent – Highland Park, Texas</p>
+            <div class="prop-footer">
+              <span class="prop-price">$8,900<span class="prop-price-mo">/mo</span></span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="prop-card" id="prop-card-3">
+          <div class="prop-img-wrapper">
+            <img src="prop3.png" alt="Single family home Upper East Side New York" class="prop-img" loading="lazy" />
+            <span class="prop-badge badge-sale">FOR SALE</span>
+            <a href="#contact" class="prop-visit-btn" id="visit-btn-3">
+              <span class="visit-icon">▶</span> Visit
+            </a>
+            <div class="prop-img-overlay"></div>
+          </div>
+          <div class="prop-info">
+            <p class="prop-address">📍 400 Park Ave, New York, NY 10035</p>
+            <div class="prop-meta">
+              <span class="meta-item">🛏 5</span>
+              <span class="meta-item">🚿 8</span>
+              <span class="meta-item">🌡 A/C</span>
+              <span class="meta-item">📐 4,200 sqft</span>
+            </div>
+            <p class="prop-title">5-Bedroom Single-Family Home for<br />Sale – Upper East Side, New York</p>
+            <div class="prop-footer">
+              <span class="prop-price">$5,250,000</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="prop-card" id="prop-card-4">
+          <div class="prop-img-wrapper">
+            <img src="prop4.png" alt="Luxury modern home Beverly Hills" class="prop-img" loading="lazy" />
+            <span class="prop-badge badge-sale">FOR SALE</span>
+            <a href="#contact" class="prop-visit-btn" id="visit-btn-4">
+              <span class="visit-icon">▶</span> Visit
+            </a>
+            <div class="prop-img-overlay"></div>
+          </div>
+          <div class="prop-info">
+            <p class="prop-address">📍 9400 Wilshire Blvd, Beverly Hills, CA 90210</p>
+            <div class="prop-meta">
+              <span class="meta-item">🛏 5</span>
+              <span class="meta-item">🚿 7</span>
+              <span class="meta-item">🌡 A/C</span>
+              <span class="meta-item">📐 5,100 sqft</span>
+            </div>
+            <p class="prop-title">Luxury 5-Bedroom Modern<br />Home for Sale – Beverly Hills</p>
+            <div class="prop-footer">
+              <span class="prop-price">$9,950,000</span>
+            </div>
+          </div>
+        </div>
+
+      </div><!-- /listings-grid -->
+
+      <!-- CTA Button -->
+      <div class="listings-cta reveal-up" data-delay="0">
+        <a href="#explore" class="btn-view-more" id="btn-view-more">
+          VIEW MORE PROPERTIES <span class="btn-arrow-dark">›</span>
+        </a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ======= NEIGHBORHOODS SECTION ======= -->
+  <section class="neighborhoods-section" id="neighborhoods">
+    <div class="neighborhoods-container">
+
+      <!-- Section Header: label left, heading right -->
+      <div class="neighborhoods-header">
+        <div class="nbh-label-col reveal-left" data-delay="0">
+          <div class="nbh-label">■ NEIGHBORHOODS</div>
+        </div>
+        <div class="nbh-heading-col reveal-right" data-delay="100">
+          <h2 class="nbh-heading">
+            Where you live matters<br />— pick the perfect spot
+          </h2>
+        </div>
+      </div>
+
+      <!-- 3x2 City Grid -->
+      <div class="nbh-grid">
+
+        <!-- City 1 -->
+        <a href="#" class="nbh-card" id="nbh-card-1">
+          <div class="nbh-img-wrapper">
+            <img src="city1.png" alt="Miami Beach, Florida" class="nbh-img" loading="lazy" />
+            <div class="nbh-img-overlay"></div>
+          </div>
+          <div class="nbh-caption">
+            <span class="nbh-city-name">Miami Beach, <span class="nbh-state">Florida</span></span>
+            <span class="nbh-arrow">›</span>
+          </div>
+        </a>
+
+        <!-- City 2 -->
+        <a href="#" class="nbh-card" id="nbh-card-2">
+          <div class="nbh-img-wrapper">
+            <img src="city2.png" alt="Beverly Hills, California" class="nbh-img" loading="lazy" />
+            <div class="nbh-img-overlay"></div>
+          </div>
+          <div class="nbh-caption">
+            <span class="nbh-city-name">Beverly Hills, <span class="nbh-state">California</span></span>
+            <span class="nbh-arrow">›</span>
+          </div>
+        </a>
+
+        <!-- City 3 -->
+        <a href="#" class="nbh-card" id="nbh-card-3">
+          <div class="nbh-img-wrapper">
+            <img src="city3.png" alt="Malibu, California" class="nbh-img" loading="lazy" />
+            <div class="nbh-img-overlay"></div>
+          </div>
+          <div class="nbh-caption">
+            <span class="nbh-city-name">Malibu, <span class="nbh-state">California</span></span>
+            <span class="nbh-arrow">›</span>
+          </div>
+        </a>
+
+        <!-- City 4 -->
+        <a href="#" class="nbh-card" id="nbh-card-4">
+          <div class="nbh-img-wrapper">
+            <img src="city4.png" alt="Hawaii" class="nbh-img" loading="lazy" />
+            <div class="nbh-img-overlay"></div>
+          </div>
+          <div class="nbh-caption">
+            <span class="nbh-city-name">Hawaii</span>
+            <span class="nbh-arrow">›</span>
+          </div>
+        </a>
+
+        <!-- City 5 -->
+        <a href="#" class="nbh-card" id="nbh-card-5">
+          <div class="nbh-img-wrapper">
+            <img src="city5.png" alt="Brickell, Miami" class="nbh-img" loading="lazy" />
+            <div class="nbh-img-overlay"></div>
+          </div>
+          <div class="nbh-caption">
+            <span class="nbh-city-name">Brickell, <span class="nbh-state">Miami</span></span>
+            <span class="nbh-arrow">›</span>
+          </div>
+        </a>
+
+        <!-- City 6 -->
+        <a href="#" class="nbh-card" id="nbh-card-6">
+          <div class="nbh-img-wrapper">
+            <img src="city6.png" alt="SoHo, New York City" class="nbh-img" loading="lazy" />
+            <div class="nbh-img-overlay"></div>
+          </div>
+          <div class="nbh-caption">
+            <span class="nbh-city-name">SoHo, <span class="nbh-state">New York City</span></span>
+            <span class="nbh-arrow">›</span>
+          </div>
+        </a>
+
+      </div><!-- /nbh-grid -->
+
+      <!-- CTA -->
+      <div class="nbh-cta reveal-up" data-delay="0">
+        <a href="#" class="btn-view-neighborhoods" id="btn-view-neighborhoods">
+          VIEW ALL NEIGHBORHOODS <span class="btn-arrow-dark">›</span>
+        </a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ======= SERVICES SECTION ======= -->
+  <section class="services-section" id="sell">
+    <div class="services-container">
+
+      <!-- Header — centered -->
+      <div class="services-header">
+        <div class="svc-label reveal-up" data-delay="0">
+          <span class="svc-label-dot">■</span> SERVICES
+        </div>
+        <h2 class="svc-heading reveal-up" data-delay="120">
+          Service, support, and strategy —<br />made simple from start to finish.
+        </h2>
+      </div>
+
+      <!-- Accordion List -->
+      <div class="svc-accordion" id="svc-accordion">
+
+        <!-- Item 1 -->
+        <div class="svc-item reveal-up" data-delay="0" id="svc-item-1">
+          <button class="svc-toggle" id="svc-toggle-1" aria-expanded="false" aria-controls="svc-body-1">
+            <span class="svc-plus" aria-hidden="true">+</span>
+            <span class="svc-title">Buy a property</span>
+          </button>
+          <div class="svc-body" id="svc-body-1" role="region">
+            <div class="svc-body-inner">
+              <p class="svc-desc">
+                Find your dream home with local experts who understand every street, price
+                trend, and hidden gem. We make buying smooth,
+                <mark class="hl-gold">transparent</mark>, and exciting.
+              </p>
+              <ul class="svc-list">
+                <li>Home search & property tours</li>
+                <li>Market insights & price negotiation</li>
+                <li>Mortgage & financing assistance</li>
+                <li>Closing coordination & legal guidance</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 2 -->
+        <div class="svc-item reveal-up" data-delay="80" id="svc-item-2">
+          <button class="svc-toggle" id="svc-toggle-2" aria-expanded="false" aria-controls="svc-body-2">
+            <span class="svc-plus" aria-hidden="true">+</span>
+            <span class="svc-title">Sell your property</span>
+          </button>
+          <div class="svc-body" id="svc-body-2" role="region">
+            <div class="svc-body-inner">
+              <p class="svc-desc">
+                From <mark class="hl-blue">pricing</mark> to closing, we handle every detail to
+                <mark class="hl-blue">help you sell faster</mark> and for the best value — with
+                zero guesswork.
+              </p>
+              <ul class="svc-list">
+                <li>Property valuation & pricing strategy</li>
+                <li>Professional photography & staging</li>
+                <li>Online listings & social media marketing</li>
+                <li>Offer management & negotiation</li>
+              </ul>
+              <div class="svc-footer">
+                <a href="#" class="btn-svc-action">GET A FREE VALUATION <span>›</span></a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 3 -->
+        <div class="svc-item reveal-up" data-delay="160" id="svc-item-3">
+          <button class="svc-toggle" id="svc-toggle-3" aria-expanded="false" aria-controls="svc-body-3">
+            <span class="svc-plus" aria-hidden="true">+</span>
+            <span class="svc-title">Rent &amp; lease</span>
+          </button>
+          <div class="svc-body" id="svc-body-3" role="region">
+            <div class="svc-body-inner">
+              <p class="svc-desc">
+                Whether you're <mark class="hl-gold">finding a place to live</mark> or
+                <mark class="hl-gold">renting out your property</mark>, we make leasing easy,
+                safe, and stress-free.
+              </p>
+              <ul class="svc-list">
+                <li>Rental listings & tenant screening</li>
+                <li>Lease drafting & documentation</li>
+                <li>Property viewing coordination</li>
+                <li>Maintenance & management support</li>
+              </ul>
+              <div class="svc-footer">
+                <a href="#" class="btn-svc-action">EXPLORE PROPERTIES <span>›</span></a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 4 -->
+        <div class="svc-item reveal-up" data-delay="240" id="svc-item-4">
+          <button class="svc-toggle" id="svc-toggle-4" aria-expanded="false" aria-controls="svc-body-4">
+            <span class="svc-plus" aria-hidden="true">+</span>
+            <span class="svc-title">Property management</span>
+          </button>
+          <div class="svc-body" id="svc-body-4" role="region">
+            <div class="svc-body-inner">
+              <p class="svc-desc">
+                We take care of your property <mark class="hl-blue">like it's our own</mark> —
+                ensuring <mark class="hl-gold">steady returns, reliable tenants, and peace of
+                mind</mark> all year round.
+              </p>
+              <ul class="svc-list">
+                <li>Tenant communication & rent collection</li>
+                <li>Maintenance scheduling & repairs</li>
+                <li>Financial reporting & budgeting</li>
+                <li>Lease renewals & inspections</li>
+              </ul>
+              <div class="svc-footer">
+                <a href="#" class="btn-svc-action">SUBMIT PROPERTIES <span>›</span></a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div><!-- /svc-accordion -->
+
+    </div>
+  </section>
+
+
+  <!-- ======= UNIQUENESS SECTION ======= -->
+  <section class="uniqueness-section" id="uniqueness">
+    <div class="uniqueness-container">
+      
+      <div class="uniqueness-header">
+        <div class="uq-label-col reveal-left" data-delay="0">
+          <div class="uq-label">■ OUR UNIQUENESS</div>
+        </div>
+        <div class="uq-heading-col reveal-right" data-delay="100">
+          <h2 class="uq-heading">
+            Why we're not just another agency<br />— we're your real estate sidekick
+          </h2>
+        </div>
+      </div>
+
+      <div class="uq-grid">
+        <!-- Card 1 -->
+        <div class="uq-card reveal-up" data-delay="0">
+          <div class="uq-card-inner">
+            <h3 class="uq-card-title"><mark>Verified listings you can trust</mark></h3>
+            <ul class="uq-list">
+              <li>Every property checked for accuracy</li>
+              <li>No fake or outdated information</li>
+              <li>Transparent details, zero surprises</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="uq-card reveal-up" data-delay="100">
+          <div class="uq-card-inner">
+            <h3 class="uq-card-title"><mark>Local experts, real guidance</mark></h3>
+            <ul class="uq-list">
+              <li>Agents who know the neighborhoods</li>
+              <li>Tips on schools, commutes & lifestyle</li>
+              <li>Honest advice tailored to you</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="uq-card reveal-up" data-delay="200">
+          <div class="uq-card-inner">
+            <h3 class="uq-card-title"><mark>Stress-free buying & selling</mark></h3>
+            <ul class="uq-list">
+              <li>We manage paperwork and negotiations</li>
+              <li>Simple, step-by-step support</li>
+              <li>Smooth process from start to finish</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="uq-card reveal-up" data-delay="300">
+          <div class="uq-card-inner">
+            <h3 class="uq-card-title"><mark>Fast tours & easy contact</mark></h3>
+            <ul class="uq-list">
+              <li>Schedule viewings in one click</li>
+              <li>Connect via phone, WhatsApp, or email</li>
+              <li>Quick response from our team</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- ======= COMPARISON SECTION ======= -->
+  <section class="comparison-section">
+    <div class="comparison-bg-wrapper">
+      <img src="comparison-bg.png" alt="Scenic background" class="comparison-bg-img" />
+      <div class="comparison-overlay"></div>
+    </div>
+    
+    <div class="comparison-container">
+      <div class="comparison-box reveal-up">
+        
+        <!-- Other Agencies -->
+        <div class="comp-column other-agencies">
+          <h3 class="comp-title">Other agencies</h3>
+          <ul class="comp-list">
+            <li><span class="comp-icon">✕</span> <del>Pushy sales approach</del></li>
+            <li><span class="comp-icon">✕</span> <del>Generic listings, often outdated</del></li>
+            <li><span class="comp-icon">✕</span> <del>Complicated process full of paperwork</del></li>
+            <li><span class="comp-icon">✕</span> <del>Hard to reach agents</del></li>
+            <li><span class="comp-icon">✕</span> <del>One-size-fits-all service</del></li>
+            <li><span class="comp-icon">✕</span> <del>Focus only on closing deals</del></li>
+            <li><span class="comp-icon">✕</span> <del>Limited area knowledge</del></li>
+            <li><span class="comp-icon">✕</span> <del>Confusing websites and search tools</del></li>
+          </ul>
+        </div>
+
+        <!-- Our Agency -->
+        <div class="comp-column our-agency">
+          <h3 class="comp-title">Our agency</h3>
+          <ul class="comp-list">
+            <li><span class="comp-icon">✓</span> Friendly guidance with no pressure</li>
+            <li><span class="comp-icon">✓</span> Verified listings updated daily</li>
+            <li><span class="comp-icon">✓</span> Step-by-step support, we handle all</li>
+            <li><span class="comp-icon">✓</span> Easy contact anytime</li>
+            <li><span class="comp-icon">✓</span> Personalized advice for your needs</li>
+            <li><span class="comp-icon">✓</span> Focus on building relationships</li>
+            <li><span class="comp-icon">✓</span> Local experts who know inside-out</li>
+            <li><span class="comp-icon">✓</span> Simple and fast property search</li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ======= REVIEWS SECTION ======= -->
+  <section class="reviews-section" id="reviews">
+    <div class="reviews-container">
+      
+      <div class="reviews-header reveal-up">
+        <div class="rev-label">■ REVIEWS</div>
+        <h2 class="rev-heading">Stories from people who<br />found their place with us</h2>
+      </div>
+
+      <div class="reviews-carousel-wrapper">
+        <div class="reviews-carousel">
+          
+          <!-- Card 1 (Video Style) -->
+          <div class="rev-card video-card reveal-up" data-delay="0">
+            <div class="rev-card-inner">
+              <img src="review1.png" alt="Quentin Hart" class="rev-img" />
+              <div class="rev-overlay">
+                <div class="rev-play-btn"><span>▶</span></div>
+                <div class="rev-quote">"..It wasn't just fast — it was personal.."</div>
+                <div class="rev-info">
+                  <div class="rev-name">Quentin Hart</div>
+                  <div class="rev-loc">DALLAS</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 2 (Text Style) -->
+          <div class="rev-card text-card reveal-up" data-delay="100">
+            <div class="rev-card-inner">
+              <div class="rev-text-top">
+                <h4 class="rev-tag"><mark>Fastest home tour booking ever!</mark></h4>
+                <p class="rev-content">
+                  "I clicked on a listing, and within hours, I was walking through the front door. That kind of speed blew my mind. But it wasn't just fast — it was personal. The agent pointed out details I would have missed."
+                </p>
+              </div>
+              <div class="rev-text-bottom">
+                <div class="rev-info">
+                  <div class="rev-name">Thayer Knox</div>
+                  <div class="rev-loc">DALLAS</div>
+                </div>
+                <img src="review3.png" alt="Profile" class="rev-pfp" />
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 3 (Image Style) -->
+          <div class="rev-card image-card reveal-up" data-delay="200">
+            <div class="rev-card-inner">
+              <img src="review2.png" alt="Mark T" class="rev-img" />
+              <div class="rev-overlay">
+                <div class="rev-quote">"I recommend them to everyone — even my picky cousin."</div>
+                <div class="rev-info">
+                  <div class="rev-name">Mark T</div>
+                  <div class="rev-loc">HOME OWNER, CHICAGO</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 4 (Text Style) -->
+          <div class="rev-card text-card reveal-up" data-delay="300">
+            <div class="rev-card-inner">
+              <div class="rev-text-top">
+                <h4 class="rev-tag"><mark>Found my dream home without losing my sanity!</mark></h4>
+                <p class="rev-content">
+                  "I had dealt with agents before who only pushed properties they wanted to sell. This was totally different. They asked the right questions, showed me homes that matched my lifestyle."
+                </p>
+              </div>
+              <div class="rev-text-bottom">
+                <div class="rev-info">
+                  <div class="rev-name">Malcolm Reeves</div>
+                  <div class="rev-loc">MIAMI</div>
+                </div>
+                <img src="review3.png" alt="Profile" class="rev-pfp" />
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 5 (Video Style) -->
+          <div class="rev-card video-card reveal-up" data-delay="400">
+            <div class="rev-card-inner">
+              <img src="review3.png" alt="Evander Cruz" class="rev-img" />
+              <div class="rev-overlay">
+                <div class="rev-play-btn"><span>▶</span></div>
+                <div class="rev-quote">"They made me feel like my time actually mattered."</div>
+                <div class="rev-info">
+                  <div class="rev-name">Evander Cruz</div>
+                  <div class="rev-loc">DALLAS</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div><!-- /reviews-carousel -->
+      </div><!-- /reviews-carousel-wrapper -->
+
+      <div class="reviews-dots">
+        <span class="dot active"></span>
+        <span class="dot"></span>
+        <span class="dot"></span>
+        <span class="dot"></span>
+        <span class="dot"></span>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- ======= FAQ SECTION ======= -->
+  <section class="faq-section" id="faq">
+    <div class="faq-container">
+      
+      <div class="faq-header reveal-up">
+        <h2 class="faq-heading">Common questions</h2>
+        <p class="faq-subheading">Everything you need to know about the process and our services.</p>
+      </div>
+
+      <div class="faq-list">
+        
+        <!-- FAQ 1 -->
+        <div class="faq-item reveal-up" data-delay="0">
+          <button class="faq-toggle">
+            <span>How do I start the buying process?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-body">
+            <div class="faq-content">
+              To start, simply browse our listings or contact one of our agents. We'll help you define your budget, location preferences, and must-have features to find the perfect match.
+            </div>
+          </div>
+        </div>
+
+        <!-- FAQ 2 -->
+        <div class="faq-item reveal-up" data-delay="50">
+          <button class="faq-toggle">
+            <span>What documents do I need to sell my home?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-body">
+            <div class="faq-content">
+              Typically, you'll need the title deed, recent tax records, utility bills, and any renovation permits. Our team will provide a detailed checklist based on your specific location.
+            </div>
+          </div>
+        </div>
+
+        <!-- FAQ 3 -->
+        <div class="faq-item reveal-up" data-delay="100">
+          <button class="faq-toggle">
+            <span>Do you handle property rentals as well?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-body">
+            <div class="faq-content">
+              Yes, we have a dedicated team for rentals and leasing. Whether you're looking for a temporary home or want to list your property for rent, we've got you covered.
+            </div>
+          </div>
+        </div>
+
+        <!-- FAQ 4 -->
+        <div class="faq-item reveal-up" data-delay="150">
+          <button class="faq-toggle">
+            <span>How long does it typically take to close a deal?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-body">
+            <div class="faq-content">
+              On average, a deal can close within 30 to 60 days. However, this varies depending on financing, inspections, and local legal requirements.
+            </div>
+          </div>
+        </div>
+
+        <!-- FAQ 5 -->
+        <div class="faq-item reveal-up" data-delay="200">
+          <button class="faq-toggle">
+            <span>What are your service fees?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-body">
+            <div class="faq-content">
+              Our fees are competitive and transparent. We work on a commission basis for sales and fixed management fees for rentals. Contact us for a personalized quote.
+            </div>
+          </div>
+        </div>
+
+        <!-- FAQ 6 -->
+        <div class="faq-item reveal-up" data-delay="250">
+          <button class="faq-toggle">
+            <span>Can I schedule tours for multiple properties?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-body">
+            <div class="faq-content">
+              Absolutely! We can organize a custom "property tour" day for you, where we visit multiple homes that fit your criteria in a single afternoon.
+            </div>
+          </div>
+        </div>
+
+      </div><!-- /faq-list -->
+
+    </div>
+  </section>
+
+
+  <!-- ======= FOOTER ======= -->
+  <footer class="footer">
+    <div class="footer-container">
+      
+      <div class="footer-top">
+        <!-- Col 1: Pages -->
+        <div class="footer-col">
+          <h4 class="footer-title">■ PAGES</h4>
+          <ul class="footer-links">
+            <li><a href="#hero">Home <span>›</span></a></li>
+            <li><a href="#about">About us <span>›</span></a></li>
+            <li><a href="#services">Services <span>›</span></a></li>
+            <li><a href="#blogs">Blogs <span>›</span></a></li>
+            <li><a href="#careers">Careers <span>›</span></a></li>
+            <li><a href="#reviews">Reviews <span>›</span></a></li>
+            <li><a href="#sell">Sell Properties <span>›</span></a></li>
+            <li><a href="#explore">Recent Properties <span>›</span></a></li>
+            <li><a href="#contact">Contact <span>›</span></a></li>
+          </ul>
+        </div>
+
+        <!-- Col 2: Explore -->
+        <div class="footer-col">
+          <h4 class="footer-title">■ EXPLORE PROPERTIES</h4>
+          <ul class="footer-links">
+            <li><a href="#explore">All Properties <span>›</span></a></li>
+            <li><a href="#agents">Agents <span>›</span></a></li>
+            <li><a href="#neighborhoods">Neighborhoods <span>›</span></a></li>
+          </ul>
+        </div>
+
+        <!-- Col 3: Subscribe -->
+        <div class="footer-col">
+          <h4 class="footer-title">■ GET FREE UPDATES</h4>
+          <div class="footer-subscribe">
+            <input type="email" placeholder="your@email.com" class="sub-input" />
+            <button class="sub-btn">SUBSCRIBE <span>›</span></button>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-main">
+        <h2 class="footer-logo-text">Realist</h2>
+        <div class="footer-socials">
+          <a href="#" class="social-icon">𝕏</a>
+          <a href="#" class="social-icon">📷</a>
+          <a href="#" class="social-icon">🎵</a>
+          <a href="#" class="social-icon">💼</a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div class="footer-legal">
+          <a href="#">PRIVACY POLICY</a>
+          <a href="#">TERMS</a>
+        </div>
+        <div class="footer-copy">
+          © 2026 REALIST REAL ESTATE. ALL RIGHTS RESERVED.
+        </div>
+      </div>
+
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
